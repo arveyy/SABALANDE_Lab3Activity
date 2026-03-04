@@ -1,0 +1,24 @@
+{
+  "name": "sabalande_lab3activity",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arveyy/SABALANDE_Lab3Activity.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/arveyy/SABALANDE_Lab3Activity/issues"
+  },
+  "homepage": "https://github.com/arveyy/SABALANDE_Lab3Activity#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
